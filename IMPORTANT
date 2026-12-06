@@ -1,5 +1,6 @@
 Goto PowerShell and Install it
 python -m pip install --upgrade pip
 python -m pip install streamlit pandas numpy scikit-learn shap matplotlib plotly
+python -m pip install xgboost lightgbm catboost
 For Run:
 python -m streamlit run app.py
