@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.joblib
+uploaded_water_data.csv
+.venv/
